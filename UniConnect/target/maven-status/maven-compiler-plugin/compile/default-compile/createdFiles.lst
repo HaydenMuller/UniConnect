@@ -1,0 +1,12 @@
+com\eduvos\uniconnect\HomeServlet.class
+com\eduvos\uniconnect\ChatServlet.class
+com\eduvos\uniconnect\JakartaRestConfiguration.class
+com\eduvos\uniconnect\LogoutServlet.class
+com\eduvos\uniconnect\SessionServlet.class
+com\eduvos\uniconnect\LoginServlet.class
+com\eduvos\uniconnect\RegistrationServlet.class
+com\eduvos\uniconnect\utils\dbManager.class
+com\eduvos\uniconnect\ChatEndpoint.class
+com\eduvos\uniconnect\resources\JakartaEE10Resource.class
+com\eduvos\uniconnect\ConversationsServlet.class
+com\eduvos\uniconnect\User.class
